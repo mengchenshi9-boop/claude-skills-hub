@@ -1,0 +1,168 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #d97757;
+  --ifm-color-primary-dark: #d4623e;
+  --ifm-color-primary-darker: #d15733;
+  --ifm-color-primary-darkest: #ac4426;
+  --ifm-color-primary-light: #de8c70;
+  --ifm-color-primary-lighter: #e19b7f;
+  --ifm-color-primary-lightest: #ebb5a1;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+
+  /* Warm color scheme */
+  --ifm-background-color: #f4f1ed;
+  --ifm-navbar-background-color: #ffffff;
+  --ifm-footer-background-color: #1a1a1a;
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #e19b7f;
+  --ifm-color-primary-dark: #dc8867;
+  --ifm-color-primary-darker: #d97c5b;
+  --ifm-color-primary-darkest: #ce5f35;
+  --ifm-color-primary-light: #e6ae97;
+  --ifm-color-primary-lighter: #e9b7a3;
+  --ifm-color-primary-lightest: #f0d0c1;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+
+  --ifm-background-color: #1a1a1a;
+  --ifm-navbar-background-color: #242424;
+}
+
+/* Custom styles */
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  border-radius: 0.25rem;
+  margin-right: 0.5rem;
+}
+
+.badge--primary {
+  background-color: var(--ifm-color-primary);
+  color: white;
+}
+
+.badge--success {
+  background-color: #28a745;
+  color: white;
+}
+
+.badge--warning {
+  background-color: #ffc107;
+  color: #1a1a1a;
+}
+
+.badge--danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Hero section customization */
+.hero--primary {
+  background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+  border-bottom: 2px solid #d97757;
+  color: #ffffff;
+}
+
+.hero--primary .hero__title {
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero--primary .hero__subtitle {
+  color: #e8e3dc;
+  font-size: 1.25rem;
+}
+
+[data-theme='dark'] .hero--primary {
+  background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);
+  border-bottom: 2px solid #e19b7f;
+}
+
+[data-theme='dark'] .hero--primary .hero__title {
+  color: #ffffff;
+}
+
+[data-theme='dark'] .hero--primary .hero__subtitle {
+  color: #e8e3dc;
+}
+
+/* Code block improvements */
+.prism-code {
+  font-size: 0.9rem;
+}
+
+/* Admonition custom styles */
+.admonition {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-left: 4px solid;
+  border-radius: 4px;
+}
+
+.admonition-heading {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+/* Table of contents customization */
+.table-of-contents {
+  font-size: 0.9rem;
+}
+
+/* Card-like containers for skill pages */
+.skill-card {
+  background: var(--ifm-card-background-color);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+}
+
+/* Difficulty rating stars */
+.difficulty-stars {
+  color: #ffc107;
+  font-size: 1.2rem;
+}
+
+/* Hero button improvements */
+.hero--primary .button--secondary {
+  background-color: #d97757;
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.hero--primary .button--secondary:hover {
+  background-color: #c96645;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(217, 119, 87, 0.4);
+}
+
+[data-theme='dark'] .hero--primary .button--secondary {
+  background-color: #e19b7f;
+  color: #1a1a1a;
+}
+
+[data-theme='dark'] .hero--primary .button--secondary:hover {
+  background-color: #d97757;
+  color: #ffffff;
+}
